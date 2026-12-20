@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "autorynek",
+  "version": "${version}",
+  "name": "AutoRynek",
+  "description": "AK Rynek: autoceny, skan cen, kupowanie i sprzedaz na rynku anarchia.gg.",
+  "authors": ["AK"],
+  "license": "MIT",
+  "icon": "assets/bkrynek/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.bkubiak.bkrynek.client.BkRynekClient"]
+  },
+  "mixins": [
+    {
+      "config": "autorynek.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
